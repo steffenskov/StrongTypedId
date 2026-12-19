@@ -53,11 +53,6 @@ Finally you can recognize a `StrongTyped` value by calling the extension method 
 values furthermore implements both `IStrongTypedValue<TPrimitiveValue>` as well as `IStrongTypedValue` (The latter being
 strictly a marker interface).
 
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available
-here: https://steffenskov.github.io/StrongTypedId/
-
 # Compatibility
 
 ## Dapper.DDD.Repository

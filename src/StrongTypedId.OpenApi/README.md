@@ -27,7 +27,3 @@ builder.Services.AddOpenApi(options =>
 	options.MapStrongType(typeof(CustomerId), typeof(Guid)); // Map a single type manually
 });
 ```
-
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available here: https://steffenskov.github.io/StrongTypedId/
